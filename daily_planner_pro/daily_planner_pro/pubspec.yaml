@@ -1,0 +1,53 @@
+name: daily_planner_pro
+description: "Daily Planner Pro - A premium offline-first task & routine manager."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # State management
+  provider: ^6.1.2
+
+  # Local storage (no native build step required, pure Dart)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.3
+
+  # Notifications & alarms
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+  vibration: ^2.0.0
+
+  # Calendar view
+  table_calendar: ^3.1.2
+
+  # Charts for statistics
+  fl_chart: ^0.68.0
+
+  # UI helpers
+  intl: ^0.19.0
+  uuid: ^4.4.0
+  flutter_colorpicker: ^1.1.0
+  flutter_slidable: ^3.1.1
+  share_plus: ^9.0.0
+  file_picker: ^8.0.5
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.11
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
+    - assets/icons/
